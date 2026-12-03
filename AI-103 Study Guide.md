@@ -26,7 +26,7 @@
 - **FOUNDRY TOOLS SDKS** - help you integrate specialized ai services
 - **Foundry Toolkit extension** - directly into Visual Studio Code
 
-![ai agent developmemt stack](agent-stack.png)
+![ai agent developmemt stack](images/agent-stack.png)
 
 - **AUTHENTICATION** -
   - **Foundry SDK** = Entra ID-first
@@ -36,7 +36,7 @@
 - **AGENT CONVERSATIONS** - enable applications to interact with AI through structured, contextual exchanges
 
 **FOUNDRY PROJECTS**
-![foundry projects](foundry-projects.png)
+![foundry projects](images/foundry-projects.png)
 
 **AGENT COMPONENTS**
 
@@ -63,9 +63,9 @@
 
 - foundry provides access to 11,600+ models
   **MODEL CRITERIA**
-  ![model criteria](model-criteria.png)
+  ![model criteria](images/model-criteria.png)
   **MODEL DEPLOYMENT TYPES**
-  ![model-deployment-types](model-deployment-types.png)
+  ![model-deployment-types](images/model-deployment-types.png)
 
 **MULTIMODAL MODELS** - capable of understanding and processing multiple types of data (text, images, audio, video)
 
